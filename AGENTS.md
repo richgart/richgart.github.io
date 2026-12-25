@@ -28,3 +28,15 @@ Small edits (typos, wording tweaks, a color adjustment) can go straight to `main
 - Ask before pushing: pushing to `main` publishes the site.
 - Don't name clients or the user's employer on the site; use generic descriptions like "national fiber infrastructure provider".
 - Keep the user's phone number and email off the public pages unless they ask.
+- The new site was approved on December 25, 2026 with the user's employers and email on it.
+
+## How the site is put together
+
+- `_source/build.mjs` writes every page (`index.html`, `about/`, `work/` and so on). Don't edit those pages by hand, because the next build overwrites them.
+- Change words in `_source/words`, drawings in `_source/drawings` and styles in `assets/site.css`. Then run `node _source/build.mjs`. It needs Node and nothing else, and it checks every link.
+- In the words files, `[[text]]` is green and marks the user's own work and results. `<<text>>` is bold black and marks job titles, kinds of company and how big something was.
+- The words are approved. Don't reword them, and don't add a number, tool or result without asking.
+- Quotes stay word for word, with the person's title and no name.
+- Skills and software are plain labels. Only the role labels are links.
+- After a change, look at it at 390, 820, 1024 and 1280 px wide.
+- For a new resume, replace `Rich-Gartenberg-Resume.pdf`, then remake `assets/resume-1700.png` and `assets/resume-860.png` from it.

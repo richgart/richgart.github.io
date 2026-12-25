@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ai-workflow",
+    "to": "/work/ai-workflow/",
+    "title": "Built an AI workflow that [[all ten program\u00a0managers]] use",
+    "fact": "[[30+ hours]] of workshops turned into requirements [[in one day]]",
+    "company": "National fiber provider",
+    "role": "<<Program manager>> via Slalom",
+    "year": "2026",
+    "grayInDrawing": "The program team",
+    "underDrawing": null,
+    "needed": "Engineering needed the requirements from <<30+ hours>> of recorded workshops to finalize the MVP. I was asked to pull them out in one day.",
+    "owned": [
+      "Every version of the prompt, tested against [[my own notes]] from the same workshops",
+      "[[One clean list]] for engineering, with design and functional requirements split out and an owner on each",
+      "Showing the program managers how to run it and what to look for when they check it",
+      "A daily dashboard that follows [[1,000+ requirements]] from workshop to Jira"
+    ],
+    "result": "The requirements went to the <<SVP>> running platform engineering, and the <<CIO>> noticed how fast the program caught up. They moved me into an AI role, and the workflow is now [[the standard]] for a program office serving <<3,000 people>>. It has run on [[100+ workshops]] and saved [[hundreds of hours]], with a person reviewing the output every time. All of it ran in AI tools the company had approved.",
+    "afterResult": {
+      "text": "I went on to build the tools behind the program’s standups, RAID meetings and status slides.",
+      "link": "See the COO dashboards",
+      "to": "/work/coo-dashboards/"
+    },
+    "quote": "spot",
+    "moreQuotes": [
+      "owner",
+      "expert"
+    ],
+    "roles": [
+      "AI enablement",
+      "Strategy and operations",
+      "Program management"
+    ],
+    "skills": [
+      "Prompt design",
+      "Context engineering",
+      "Human-in-the-loop review",
+      "Requirements",
+      "Workflow design",
+      "Output testing",
+      "AI adoption",
+      "Training",
+      "Documentation",
+      "Process improvement"
+    ],
+    "software": [
+      "Copilot",
+      "ChatGPT",
+      "Excel"
+    ]
+  },
+  {
+    "id": "bank-training",
+    "to": "/work/bank-training/",
+    "title": "Ran a training rollout for [[11,000 bankers]] in under two\u00a0months",
+    "fact": "[[99%]] completion across 18 workstreams",
+    "company": "<<Fortune 500>> bank",
+    "role": "<<Program manager>> via Slalom",
+    "year": "2025",
+    "grayInDrawing": "The rest of the program",
+    "underDrawing": null,
+    "needed": "This was the bank’s first company\u2011wide training since a merger five years earlier. It was meant to reach <<2.4 million customers>> through <<11,000 people>> in <<60 markets>>, with <<18 workstreams>> and two outside vendors to coordinate.",
+    "owned": [
+      "Keeping every workstream owner and both vendors [[on their dates]] while the scope was still being worked out",
+      "Calls twice a week to get answers from everyone at once",
+      "A weekly report for <<senior leaders>>, and help with the steering committee decks",
+      "The [[badging strategy]], start to finish"
+    ],
+    "result": "[[99%]] of the 11,000 finished, with more than [[90% positive]] feedback. The <<CEO>> recognized the program, and the bank asked for me by name to stay on. One teammate started calling me the “client\u00a0therapist.”",
+    "afterResult": null,
+    "quote": "slippage",
+    "moreQuotes": [
+      "oneofus",
+      "need",
+      "noise"
+    ],
+    "roles": [
+      "Program management",
+      "Chief of staff"
+    ],
+    "skills": [
+      "Operating rhythm",
+      "Change management",
+      "Vendor coordination",
+      "Executive reporting",
+      "Workstream coordination",
+      "Stakeholder alignment",
+      "Capacity planning",
+      "Meeting facilitation",
+      "Success metrics",
+      "Risk management"
+    ],
+    "software": [
+      "Microsoft Lists",
+      "PowerPoint",
+      "Excel"
+    ]
+  },
+  {
+    "id": "hospitality",
+    "to": "/work/hospitality/",
+    "title": "Cut a month of debate [[down to one page]] on a $1B+ program",
+    "fact": "The <<VP\u00a0of\u00a0IT>> took it to the <<CTO>>, and I ranked [[all 28 domains]] for the architects",
+    "company": "<<Fortune 500>> hospitality company",
+    "role": "<<Program manager>> via Slalom",
+    "year": "2024",
+    "grayInDrawing": "The program team",
+    "underDrawing": null,
+    "needed": "<<Five architects>> covered <<28 domains>> of a <<$1B+>> IT transformation with <<2,000+ people>>. <<Hundreds of defects>> were open, many of them weeks old, and the <<VP\u00a0of\u00a0IT>> wanted a clear view of where things stood.",
+    "owned": [
+      "Going through the backlog in Jira and writing out each architect’s [[next steps]]",
+      "Their [[daily standup]], and the log of risks and decisions",
+      "A weekly strategy session with the <<VP\u00a0of\u00a0IT>>, and a status report every Monday",
+      "Intake for every new environment the domains asked for"
+    ],
+    "result": "Leaders had gone back and forth on the defects for a month. I built one page [[in a day]] that showed every metric improving each week, and the <<VP\u00a0of\u00a0IT>> presented it to the <<CTO>>. The architects could see which domains [[came first]].",
+    "afterResult": null,
+    "quote": "numbers",
+    "moreQuotes": [
+      "architects",
+      "cracks"
+    ],
+    "roles": [
+      "Chief of staff",
+      "Program management",
+      "Strategy and operations"
+    ],
+    "skills": [
+      "Operating rhythm",
+      "Prioritization",
+      "Executive reporting",
+      "Data analysis",
+      "Defect analysis",
+      "Risk management",
+      "Backlog refinement",
+      "Meeting facilitation",
+      "Stakeholder alignment",
+      "Intake management"
+    ],
+    "software": [
+      "Jira",
+      "Excel"
+    ]
+  },
+  {
+    "id": "coo-dashboards",
+    "to": "/work/coo-dashboards/",
+    "title": "Built a COO’s [[daily dashboards]] and turned the weekly deck into [[a\u00a0few\u00a0clicks]]",
+    "fact": "The dashboards also run a [[50+ person]] meeting and cover testing by <<150+ people>>",
+    "company": "National fiber provider",
+    "role": "<<Program manager>> via Slalom",
+    "year": "2026",
+    "grayInDrawing": null,
+    "underDrawing": {
+      "text": "The biggest job was 30+ hours of workshops in one day.",
+      "link": "See the AI workflow",
+      "to": "/work/ai-workflow/"
+    },
+    "needed": "With <<19 workstreams>> and <<150+ people>> in user testing, leaders needed fresh numbers every day. There was no time for a typical BI build.",
+    "owned": [
+      "All the reporting, from development and testing to go\u2011live checks",
+      "Quick one\u2011off dashboards when a new question came up",
+      "Teaching the team to use AI on their own problems"
+    ],
+    "result": "The daily standup and a [[50+ person]] RAID meeting both run on my dashboards, and other people lead them. The status flow covers every workstream and could save [[30 to 45 minutes]] per person each week.",
+    "afterResult": null,
+    "quote": "swiss",
+    "moreQuotes": [
+      "uat",
+      "couldnt"
+    ],
+    "roles": [
+      "AI enablement",
+      "Chief of staff",
+      "Program management"
+    ],
+    "skills": [
+      "Requirements",
+      "Automation",
+      "Executive reporting",
+      "Dashboards",
+      "Data visualization",
+      "Rapid prototyping",
+      "AI-assisted development",
+      "UAT reporting",
+      "RAID reporting",
+      "Process improvement"
+    ],
+    "software": [
+      "ChatGPT",
+      "Power Automate",
+      "SharePoint",
+      "PowerPoint",
+      "Jira"
+    ]
+  },
+  {
+    "id": "telecom",
+    "to": "/work/telecom/",
+    "title": "Took over a $40M program and [[beat its goal]]",
+    "fact": "[[93%]] modernized against a goal of 80%",
+    "company": "<<Fortune 500>> telecom",
+    "role": "<<Program manager>> via Slalom",
+    "year": "2021–2022",
+    "grayInDrawing": "The nine domains",
+    "underDrawing": null,
+    "needed": "<<Nine domains>> were changing how they build and release software, a <<$40M>> effort. The program manager had moved on, and the nine domain leads needed a new point of contact they could trust.",
+    "owned": [
+      "Rebuilding those relationships [[one lead at a time]]",
+      "Extra time for the teams that were [[furthest behind]]",
+      "Both program\u2011wide status reports, sent to [[50+ leaders]] every week",
+      "Guides and FAQs, so teams could find their own answers after I left"
+    ],
+    "result": "The program closed with [[93%]] of its assets modernized against a goal of 80%, and the company gave it an internal award. I joined as a coordinator and [[became the program manager]], with two coordinators on my team.",
+    "afterResult": null,
+    "quote": "running",
+    "moreQuotes": [
+      "trust",
+      "headaches",
+      "pivotal"
+    ],
+    "roles": [
+      "Program management"
+    ],
+    "skills": [
+      "Relationship building",
+      "Status reporting",
+      "Stakeholder alignment",
+      "Issue resolution",
+      "Cross-team coordination",
+      "Team leadership",
+      "Meeting facilitation",
+      "Change management",
+      "Documentation",
+      "Program closeout"
+    ],
+    "software": [
+      "Jira",
+      "Confluence",
+      "PowerPoint"
+    ]
+  },
+  {
+    "id": "ai-ticketing",
+    "to": "/work/ai-ticketing/",
+    "title": "Led the team that built an AI ticketing tool [[in\u00a0three\u00a0months]]",
+    "fact": "[[22 people]] in three countries, before ChatGPT",
+    "company": "<<Fortune Global\u00a0500>> implementation",
+    "role": "<<Project manager>> at Avanade",
+    "year": "2019–2021",
+    "grayInDrawing": "Executives and the three teams",
+    "underDrawing": null,
+    "needed": "Executives wanted an AI tool that would help support teams resolve tickets faster. This was before ChatGPT, with <<three months>> and <<$250K>> to build it.",
+    "owned": [
+      "Turning what executives asked for into work [[three teams]] could build",
+      "[[Nightly meetings]], so people in three time zones could work as one team",
+      "The <<$250K>> budget and the status reports to executives",
+      "About [[ten demos]], which got the tool prioritized for sales, marketing and supply chain"
+    ],
+    "result": "The MVP was ready [[on time]] and later rolled out at two companies, including one in the <<Fortune Global\u00a0500>>. When I joined one of those rollouts, it was in the red. I reset the scope, tracked every risk and got it [[back to green]].",
+    "afterResult": null,
+    "quote": null,
+    "moreQuotes": [],
+    "roles": [
+      "Program management",
+      "AI enablement",
+      "Strategy and operations"
+    ],
+    "skills": [
+      "Agile delivery",
+      "User stories",
+      "Technical requirements",
+      "Budget",
+      "Sprint planning",
+      "Team leadership",
+      "MVP delivery",
+      "Executive reporting",
+      "Risk management",
+      "Scope management"
+    ],
+    "software": [
+      "Azure",
+      "ServiceNow",
+      "Kubernetes"
+    ]
+  },
+  {
+    "id": "pharma",
+    "to": "/work/pharma/",
+    "title": "Brought AI to [[100+ lab scientists]]",
+    "fact": "[[20+ people]] at a time in my AI sessions",
+    "company": "<<Top\u201120 global>> pharma company",
+    "role": "<<Organizational change manager>> via Slalom",
+    "year": "2025",
+    "grayInDrawing": "Scientists and leaders",
+    "underDrawing": null,
+    "needed": "A research group of <<100+ scientists>> had to track its work in Jira. Their days were already packed with lab work, so time in Jira had to be quick and worth it.",
+    "owned": [
+      "Learning Jira and its AI features [[well enough to teach them]]",
+      "Training pages in Confluence to go with the live sessions",
+      "Showing the team how to build a weekly newsletter with AI",
+      "Planning the lab move workshop, then running it in person"
+    ],
+    "result": "The Jira board became something leadership could [[report straight from]], and the dashboards I prototyped [[went into use]]. I did it on my own, stepping in for someone [[two levels above me]]. Every AI tool I used there was one the company had approved.",
+    "afterResult": null,
+    "quote": "connect",
+    "moreQuotes": [
+      "proto"
+    ],
+    "roles": [
+      "AI enablement"
+    ],
+    "skills": [
+      "AI adoption",
+      "Training",
+      "Coaching",
+      "Workshop facilitation",
+      "User stories",
+      "Change management",
+      "Dashboards",
+      "Prototyping",
+      "Internal communications",
+      "Timeline planning"
+    ],
+    "software": [
+      "Claude",
+      "Jira",
+      "Confluence",
+      "Miro"
+    ]
+  },
+  {
+    "id": "insurance",
+    "to": "/work/insurance/",
+    "title": "Brought 30+ acquired businesses onto one set of systems, [[all on time]]",
+    "fact": "[[$100M+]] in revenue, moved over weekends",
+    "company": "National insurance distributor",
+    "role": "<<Business analyst>> via Slalom",
+    "year": "2026",
+    "grayInDrawing": "Businesses and system owners",
+    "underDrawing": null,
+    "needed": "An insurance distributor was moving <<30+ acquired businesses>>, with <<$100M+>> in revenue, onto its own systems. The people who owned its apps, networks and hardware already had full calendars.",
+    "owned": [
+      "Learning enough IT to [[ask the right questions]] without the experts in the room",
+      "AI notes and recaps, so I could lead the conversation instead of writing it down",
+      "Reports that ranked what was still open, so the system owners knew where to look",
+      "Requirements through sign\u2011off, and every follow\u2011up until it closed"
+    ],
+    "result": "Every business moved [[on time]], on weekends with no room for delays. The system owners [[got time back]] for their own work.",
+    "afterResult": null,
+    "quote": "success",
+    "moreQuotes": [
+      "dots",
+      "closed",
+      "focused"
+    ],
+    "roles": [
+      "Strategy and operations",
+      "Program management"
+    ],
+    "skills": [
+      "Requirements",
+      "Stakeholder interviews",
+      "Migration planning",
+      "M&A integration",
+      "IT discovery",
+      "Change management",
+      "Meeting facilitation",
+      "Issue tracking",
+      "Status reporting",
+      "Documentation"
+    ],
+    "software": [
+      "Microsoft Lists",
+      "PowerPoint",
+      "Excel"
+    ]
+  },
+  {
+    "id": "pricing-lookup",
+    "to": "/work/pricing-lookup/",
+    "title": "Replaced up to ten pricing spreadsheets with [[one lookup]]",
+    "fact": "[[Hundreds of hours]] saved on prices behind <<billions in revenue>>",
+    "company": "<<Fortune 20>> software company",
+    "role": "<<Pricing strategy analyst>> via Slalom",
+    "year": "2022–2023",
+    "grayInDrawing": "The launch team and its data",
+    "underDrawing": null,
+    "needed": "Every new cloud region needed the right prices for <<200+ products>> before it could launch. Checking them took five to ten spreadsheets.",
+    "owned": [
+      "Interviewing the launch team to find out [[where problems kept starting]]",
+      "A framework of problem areas to fix before the next launch",
+      "The process improvement deck that went up to <<senior leaders>>",
+      "Training a new person on the team"
+    ],
+    "result": "The lookup saved [[hundreds of hours]] of checking, on prices behind <<billions in revenue>>. A <<launch manager>> planned to make one of my fixes a standard step in future launches.",
+    "afterResult": null,
+    "quote": "checklist",
+    "moreQuotes": [
+      "errors",
+      "initiative",
+      "ontime"
+    ],
+    "roles": [
+      "Strategy and operations"
+    ],
+    "skills": [
+      "Data analysis",
+      "Process improvement",
+      "Pricing",
+      "Data quality",
+      "Product launches",
+      "Incident analysis",
+      "Process mapping",
+      "Stakeholder interviews",
+      "Change requests",
+      "Cross-team coordination"
+    ],
+    "software": [
+      "Excel",
+      "SQL"
+    ]
+  },
+  {
+    "id": "procurement-tool",
+    "to": "/work/procurement-tool/",
+    "title": "Taught [[100+ people]] a procurement tool while it was still being built",
+    "fact": "For <<10,000 users>>, with feedback going to the developers [[every day]]",
+    "company": "<<Fortune 20>> software company",
+    "role": "<<Program manager>> at Avanade",
+    "year": "2019–2021",
+    "grayInDrawing": "Users and developers",
+    "underDrawing": null,
+    "needed": "A procurement organization was getting a new tool for <<10,000 people>> around the world. Each group had to learn it, and their feedback decided what the developers worked on next.",
+    "owned": [
+      "Learning the tool [[in a week]], then answering everyone’s questions about it",
+      "Being the client’s [[day\u2011to\u2011day contact]]",
+      "Checking [[hundreds of financial orders]] for quality",
+      "Tracking all of the project’s costs"
+    ],
+    "result": "The tool launched, and the project got strong feedback. The team I supported [[fully adopted]] it.",
+    "afterResult": null,
+    "quote": null,
+    "moreQuotes": [],
+    "roles": [
+      "Program management",
+      "Strategy and operations"
+    ],
+    "skills": [
+      "Change management",
+      "Software adoption",
+      "Training",
+      "Product demos",
+      "User feedback",
+      "Backlog prioritization",
+      "Daily standups",
+      "Troubleshooting",
+      "Quality audits",
+      "Cost tracking"
+    ],
+    "software": [
+      "Dynamics 365"
+    ]
+  },
+  {
+    "id": "gradient",
+    "to": "/work/gradient/",
+    "title": "Built the audit that became [[the product’s dashboard]]",
+    "fact": "[[110 listings]] across seven brands, reviewed by hand",
+    "company": "Gradient, a Pioneer Square Labs startup",
+    "role": "<<Business analyst>>",
+    "year": "2018",
+    "grayInDrawing": "Amazon listings",
+    "underDrawing": null,
+    "needed": "Brands selling on Amazon wanted to see how they compared with competitors, and other tools weren’t showing them.",
+    "owned": [
+      "Research on competitors and how they approached it",
+      "Going through all [[110 listings]] by hand, for seven bottled\u2011water brands",
+      "The analysis and the page design",
+      "Working with the developers to build it into the software"
+    ],
+    "result": "It became the [[client reporting]] in the company’s first product. I also ran the audit for three more brands and worked with the <<CEO>> on the findings.",
+    "afterResult": null,
+    "quote": null,
+    "moreQuotes": [],
+    "roles": [
+      "Strategy and operations"
+    ],
+    "skills": [
+      "Data analysis",
+      "Report design",
+      "Competitor research",
+      "Product audits",
+      "E-commerce analytics",
+      "Dashboards",
+      "MVP development",
+      "Working with developers",
+      "Executive presentations"
+    ],
+    "software": [
+      "Excel",
+      "Jungle Scout"
+    ]
+  }
+]

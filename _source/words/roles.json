@@ -1,0 +1,112 @@
+[
+  {
+    "button": "Everything",
+    "to": "/",
+    "headline": "I build what’s missing, then get people to use it.",
+    "headlineMaxWidth": "13em",
+    "intro": "I’ve spent eight years on programs at large companies, four of them in the <<Fortune 500>>. I took a <<$40M>> telecom program [[past its goal]], taught AI to a group of [[100+ lab scientists]] and helped move [[30+ acquired businesses]] onto new systems. On my current program, the <<COO>> sees my dashboards [[every day]].",
+    "quote": "oneofus",
+    "useShortQuote": false,
+    "firstThree": [
+      "ai-workflow",
+      "bank-training",
+      "hospitality"
+    ],
+    "quotes": [
+      "numbers",
+      "slippage",
+      "need",
+      "owner",
+      "running",
+      "success"
+    ]
+  },
+  {
+    "button": "AI enablement",
+    "to": "/ai-enablement/",
+    "headline": "I help busy people use AI.",
+    "headlineMaxWidth": "9em",
+    "intro": "I start with people and what they need to solve. Then I build the tool with them, and someone on the team checks every result. The workflow they run today has saved [[hundreds of hours]]. I led my first AI build, a ticketing tool, [[before ChatGPT]].",
+    "quote": "spot",
+    "useShortQuote": true,
+    "firstThree": [
+      "ai-workflow",
+      "coo-dashboards",
+      "pharma"
+    ],
+    "quotes": [
+      "owner",
+      "numbers",
+      "slippage",
+      "oneofus",
+      "checklist",
+      "success"
+    ]
+  },
+  {
+    "button": "Program management",
+    "to": "/program-management/",
+    "headline": "I take on big programs and see them through.",
+    "headlineMaxWidth": "13em",
+    "intro": "My programs have run from a three\u2011month AI build to a <<$1B+>> IT transformation, with teams in [[three countries]] and updates going to a <<COO>>. I find out what’s stuck, get the right people talking and make sure leaders hear about problems early.",
+    "quote": "slippage",
+    "useShortQuote": false,
+    "firstThree": [
+      "telecom",
+      "bank-training",
+      "ai-workflow"
+    ],
+    "quotes": [
+      "numbers",
+      "oneofus",
+      "owner",
+      "running",
+      "need",
+      "success"
+    ]
+  },
+  {
+    "button": "Chief of staff",
+    "to": "/chief-of-staff/",
+    "headline": "I pick up what falls between teams.",
+    "headlineMaxWidth": "13em",
+    "intro": "I’ve run weekly strategy sessions with a <<Fortune 500 VP>> and a [[daily sync]] that kept every workstream owner and two vendors on track. On my current program, I’m one of a few people the <<program lead>> relies on for whatever comes up.",
+    "quote": "couldnt",
+    "useShortQuote": false,
+    "firstThree": [
+      "hospitality",
+      "bank-training",
+      "coo-dashboards"
+    ],
+    "quotes": [
+      "numbers",
+      "slippage",
+      "oneofus",
+      "owner",
+      "running",
+      "need"
+    ]
+  },
+  {
+    "button": "Strategy and operations",
+    "to": "/strategy-and-operations/",
+    "headline": "I work out what to fix first.",
+    "headlineMaxWidth": "8em",
+    "intro": "On a cloud pricing team, I replaced up to ten spreadsheets with [[one lookup]] that saved [[hundreds of hours]] on prices behind <<billions in revenue>>. I also logged what went wrong at launch and suggested [[the fixes for next time]].",
+    "quote": "numbers",
+    "useShortQuote": false,
+    "firstThree": [
+      "hospitality",
+      "ai-workflow",
+      "insurance"
+    ],
+    "quotes": [
+      "slippage",
+      "oneofus",
+      "owner",
+      "checklist",
+      "need",
+      "success"
+    ]
+  }
+]

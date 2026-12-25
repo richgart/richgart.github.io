@@ -1,0 +1,177 @@
+{
+  "numbers": {
+    "text": "Shifting discussion [[from feelings to numbers]].",
+    "who": "<<VP\u00a0of\u00a0IT>>, <<Fortune 500>> hospitality company",
+    "project": "hospitality",
+    "projectLink": "See the hospitality project"
+  },
+  "slippage": {
+    "text": "Holding team accountable and [[zero slippage]].",
+    "who": "<<SVP>>, <<Fortune 500>> bank",
+    "project": "bank-training",
+    "projectLink": "See the bank project"
+  },
+  "oneofus": {
+    "text": "You were not a contractor or a partner, [[you were one of us]].",
+    "who": "<<SVP of technology>>, <<Fortune 500>> bank",
+    "project": "bank-training",
+    "projectLink": "See the bank project"
+  },
+  "need": {
+    "text": "You’ve volunteered when it made sense … [[you saw the need and helped]].",
+    "who": "<<SVP of technology>>, <<Fortune 500>> bank",
+    "project": "bank-training",
+    "projectLink": "See the bank project"
+  },
+  "noise": {
+    "text": "With so many workstreams, and tasks flying between teams, Rich\u00a0G has been the person to help [[cut through all of the noise]].",
+    "who": "<<Teammate>>, <<Fortune 500>> bank",
+    "project": "bank-training",
+    "projectLink": "See the bank project"
+  },
+  "owner": {
+    "text": "[[Takes ownership]] to drive work to completion.",
+    "who": "<<Program lead>>, national fiber provider",
+    "project": "ai-workflow",
+    "projectLink": "See the AI workflow"
+  },
+  "couldnt": {
+    "text": "I genuinely [[couldn’t do what I do without his support]] and partnership.",
+    "who": "<<Program lead>>, national fiber provider",
+    "project": "coo-dashboards",
+    "projectLink": null
+  },
+  "swiss": {
+    "text": "He truly is the [[Swiss Army knife of our program]], always willing to jump in wherever needed to help move things forward.",
+    "who": "<<Program lead>>, national fiber provider",
+    "project": "coo-dashboards",
+    "projectLink": null
+  },
+  "spot": {
+    "text": "You’re good at spotting repetitive work, figuring out where AI can take it on, and setting up solutions that [[free people to focus on more valuable work]].",
+    "short": "You’re good at spotting repetitive work, figuring out [[where AI can take it on]]…",
+    "who": "<<Teammate>>, national fiber provider",
+    "project": "ai-workflow",
+    "projectLink": "See the AI workflow"
+  },
+  "expert": {
+    "text": "You have strong expertise in using AI to automate manual, time-consuming tasks, and it has made a [[real difference in how efficiently our team works]].",
+    "who": "<<Teammate>>, national fiber provider",
+    "project": "ai-workflow",
+    "projectLink": "See the AI workflow"
+  },
+  "uat": {
+    "text": "One example that stands out was watching him take ambiguous requirements for a UAT reporting dashboard and build an impressive solution in a short time frame ([[2\u20113 iterations in a single day]]).",
+    "who": "<<Teammate>>, national fiber provider",
+    "project": "coo-dashboards",
+    "projectLink": null
+  },
+  "architects": {
+    "text": "…the architects we work with have shared that they [[feel very supported by him]].",
+    "who": "<<Teammate>>, <<Fortune 500>> hospitality company",
+    "project": "hospitality",
+    "projectLink": "See the hospitality project"
+  },
+  "cracks": {
+    "text": "…holding individuals accountable and ensuring [[nothing, and I mean nothing, falls through the cracks]]…",
+    "who": "<<Senior director>>, Slalom",
+    "project": "hospitality",
+    "projectLink": "See the hospitality project"
+  },
+  "running": {
+    "text": "You’ve come a long way from getting thrown into this new program to [[basically running it]].",
+    "who": "<<Senior technical program manager>>, <<Fortune 500>> telecom",
+    "project": "telecom",
+    "projectLink": "See the telecom project"
+  },
+  "trust": {
+    "text": "By building trust, Rich has [[turned this relationship around]].",
+    "who": "<<Colleague>>, Slalom",
+    "project": "telecom",
+    "projectLink": "See the telecom project"
+  },
+  "headaches": {
+    "text": "Setting up meetings quickly and bringing the right people together has [[saved us a lot of time and headaches]].",
+    "who": "<<Senior technical program manager>>, <<Fortune 500>> telecom",
+    "project": "telecom",
+    "projectLink": "See the telecom project"
+  },
+  "pivotal": {
+    "text": "You are [[pivotal to our success]]!",
+    "who": "<<Fortune 500>> telecom",
+    "project": "telecom",
+    "projectLink": "See the telecom project"
+  },
+  "connect": {
+    "text": "His ability to connect with others and foster a collaborative environment has [[significantly contributed to our team’s success]].",
+    "who": "<<Team lead>>, <<top\u201120 global>> pharma company",
+    "project": "pharma",
+    "projectLink": null
+  },
+  "proto": {
+    "text": "Rich has been instrumental in prototyping and implementing our Reporting and Dashboard strategy and his facilitation of a half-day meeting … was a [[tremendous help]].",
+    "who": "<<Team lead>>, <<top\u201120 global>> pharma company",
+    "project": "pharma",
+    "projectLink": null
+  },
+  "success": {
+    "text": "Your dedication and expertise were absolutely crucial, and I honestly think [[we wouldn’t have had the same success without you]].",
+    "who": "<<Principal engineer>>, national insurance distributor",
+    "project": "insurance",
+    "projectLink": "See the insurance project"
+  },
+  "dots": {
+    "text": "…connecting the dots and [[mastering the details faster than anyone expected]].",
+    "who": "<<Principal engineer>>, national insurance distributor",
+    "project": "insurance",
+    "projectLink": "See the insurance project"
+  },
+  "closed": {
+    "text": "…his knack for asking closed-ended questions that weren’t actually leading, allowing the client to provide [[clear direction with a minimum of deliberation]].",
+    "who": "<<Teammate>>, national insurance distributor",
+    "project": "insurance",
+    "projectLink": "See the insurance project"
+  },
+  "focused": {
+    "text": "His ability to [[keep meetings focused]] while ensuring all stakeholders had an opportunity to provide input was particularly valuable.",
+    "who": "<<Technical consultant>>, national insurance distributor",
+    "project": "insurance",
+    "projectLink": "See the insurance project"
+  },
+  "checklist": {
+    "text": "We plan to incorporate this approach as a [[best practice in our Checklists for future launches]]…",
+    "who": "<<Launch manager>>, <<Fortune 20>> software company",
+    "project": "pricing-lookup",
+    "projectLink": "See the pricing lookup"
+  },
+  "errors": {
+    "text": "This initiative has not only made the process [[more scalable]] but has also helped [[minimize human errors]].",
+    "who": "<<Launch manager>>, <<Fortune 20>> software company",
+    "project": "pricing-lookup",
+    "projectLink": "See the pricing lookup"
+  },
+  "initiative": {
+    "text": "…he took the initiative to analyze the launch and aggregate the data around workstreams to [[improve the process and the supporting systems]].",
+    "who": "<<Senior business planner>>, <<Fortune 20>> software company",
+    "project": "pricing-lookup",
+    "projectLink": "See the pricing lookup"
+  },
+  "ontime": {
+    "text": "He asked the right questions, learned efficiently, and [[delivered on time]].",
+    "who": "<<Senior business planner>>, <<Fortune 20>> software company",
+    "project": "pricing-lookup",
+    "projectLink": "See the pricing lookup"
+  },
+  "interest": {
+    "text": "Perhaps more than anyone I’ve ever gotten the chance to work with, I see a [[genuine interest in the people that you work with]], coworkers and customers alike.",
+    "who": "<<Teammate>>, <<Fortune 500>> telecom",
+    "project": null,
+    "projectLink": null
+  },
+  "easy": {
+    "text": "You are easy to work with, proactive in effort, emotionally intelligent, good at the small stuff when it comes to [[building meaningful relationships]].",
+    "who": "<<My manager>> at Slalom",
+    "project": null,
+    "projectLink": null
+  }
+}

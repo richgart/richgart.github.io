@@ -1,0 +1,100 @@
+{
+  "headline": "I started in data, and the people side pulled me into running programs.",
+  "text": [
+    "My first jobs were analyst jobs. I priced phone service, audited Amazon listings and reviewed deal registrations. I found I was at my best with people and questions, and that’s what moved me into program management.",
+    "I’m usually brought onto programs that are moving fast, where everyone is busy. I work out what matters most, get people working together and build what the team is missing. My longest projects ran 12 to 18 months, so I’ve had to live with what I built.",
+    "Lately that means AI, and I start with the people who will use it. I find out what takes up their day, build a tool to handle it and teach them to run it. They stay in the loop to check the results, and they get more time for solving problems.",
+    "I live in Seattle and work at Slalom."
+  ],
+  "photo": {
+    "file": "rich-gartenberg.jpg",
+    "alt": "Rich Gartenberg smiling, in a gray suit, blue shirt and Snoopy tie, with white hydrangeas behind him"
+  },
+  "quoteUnderPhoto": "interest",
+  "jobsHeading": "Where I’ve worked",
+  "jobs": [
+    {
+      "company": "Slalom",
+      "about": null,
+      "role": "<<Senior consultant>>",
+      "years": "2021–now",
+      "text": "Program and AI work for [[seven large companies]], including eight of the projects on this site."
+    },
+    {
+      "company": "Avanade",
+      "about": "Microsoft and Accenture joint venture",
+      "role": "<<Consultant>>",
+      "years": "2019–2021",
+      "text": "Led the AI ticketing tool. Taught [[100+ procurement staff]] a tool built for 10,000 users. Moved a [[160+ person]] global hack week online, which earned an award given to [[nine of 3,000+ people]] each quarter."
+    },
+    {
+      "company": "Logic20/20",
+      "about": null,
+      "role": "<<Analyst>>",
+      "years": "2018–2019",
+      "text": "Reviewed every Asia\u2011Pacific deal registration, [[more than 5,000 a year]], in about half the time allowed."
+    },
+    {
+      "company": "Gradient",
+      "about": "Pioneer Square Labs startup",
+      "role": "<<Business analyst>>",
+      "years": "2018",
+      "text": "Worked with the <<CEO>> on e\u2011commerce data and built the audit that became [[the product’s dashboard]]."
+    },
+    {
+      "company": "Audian",
+      "about": "VoIP startup",
+      "role": "<<Financial analyst>>",
+      "years": "2016–2018",
+      "text": "Analyzed [[millions of call records]] and built the [[calculator sales used for quoting]]."
+    }
+  ],
+  "paperHeading": "On paper",
+  "paper": [
+    "B.A. in Business Administration (Finance), University of Washington, cum laude",
+    "Professional Scrum Master and Professional Scrum Product Owner (PSM, PSPO)",
+    "Microsoft Azure Fundamentals (AZ\u2011900)",
+    "Google Cloud skill badges in Responsible AI, LLMs and generative AI",
+    "Eagle Scout"
+  ],
+  "quoteBesidePaper": "easy",
+  "toolsHeading": "Tools I use",
+  "tools": [
+    {
+      "group": "AI",
+      "items": [
+        "ChatGPT",
+        "Copilot",
+        "Claude"
+      ]
+    },
+    {
+      "group": "Automation and data",
+      "items": [
+        "Power Automate",
+        "SharePoint",
+        "Microsoft Lists",
+        "Excel",
+        "SQL",
+        "Power BI"
+      ]
+    },
+    {
+      "group": "Projects and systems",
+      "items": [
+        "Jira",
+        "Confluence",
+        "Azure DevOps",
+        "Dynamics 365"
+      ]
+    },
+    {
+      "group": "Workshops and decks",
+      "items": [
+        "Miro",
+        "PowerPoint",
+        "Teams"
+      ]
+    }
+  ]
+}

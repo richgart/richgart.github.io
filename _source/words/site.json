@@ -1,0 +1,63 @@
+{
+  "address": "https://richgart.github.io",
+  "name": "Rich Gartenberg",
+  "tagline": "Program manager, AI enablement, Seattle",
+  "email": "richard.gartenberg@gmail.com",
+  "linkedin": {
+    "label": "LinkedIn",
+    "to": "https://www.linkedin.com/in/richgart/"
+  },
+  "city": "Seattle, WA",
+  "menu": [
+    {
+      "label": "Work",
+      "to": "/#work"
+    },
+    {
+      "label": "What people say",
+      "to": "/#people"
+    },
+    {
+      "label": "About",
+      "to": "/about/"
+    },
+    {
+      "label": "Contact",
+      "to": "#contact"
+    }
+  ],
+  "resume": {
+    "label": "Resume",
+    "to": "/resume/",
+    "download": "Download PDF",
+    "file": "/Rich-Gartenberg-Resume.pdf",
+    "alt": "Rich Gartenberg’s one-page resume: program manager, eight years on enterprise programs, with AI work, training rollouts and software programs at Slalom and Avanade"
+  },
+  "footerQuestion": "What does your team need?",
+  "labels": {
+    "roleButtons": "Show me",
+    "work": "Work",
+    "quotes": "What people say",
+    "moreWork": "More work",
+    "alsoInRole": "Also in {role}",
+    "everythingElse": "Everything else",
+    "needed": "What was needed",
+    "owned": "What I owned",
+    "result": "Result",
+    "myWork": "My work",
+    "roles": "Roles",
+    "skills": "Skills",
+    "software": "Software",
+    "next": "Next",
+    "skip": "Skip to the page"
+  },
+  "description": "Program manager in Seattle with eight years on programs at large companies: AI workflows, training rollouts and a $40M program taken past its goal.",
+  "tabs": {
+    "home": "Rich Gartenberg, program manager, AI enablement"
+  },
+  "missing": {
+    "text": "This page isn’t here.",
+    "link": "See my work"
+  },
+  "shareAlt": "Rich Gartenberg. Program manager, AI enablement, Seattle. I build what’s missing, then get people to use it."
+}
