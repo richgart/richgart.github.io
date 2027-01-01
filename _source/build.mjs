@@ -198,11 +198,14 @@ write({
   main: () => `<section class="wrap about">
 <div>
 <h1 class="headline">${rich(about.headline)}</h1>
-${about.text.map((t) => `<p>${rich(t)}</p>`).join('\n')}
+<p>${rich(about.text[0])}</p>
+<div class="great"><h2 class="mid">${esc(about.greatHeading)}</h2>${about.great.map((g) => `<div><h3>${esc(g.name)}</h3><p>${rich(g.text)}</p></div>`).join('')}</div>
+${about.text.slice(1).map((t) => `<p>${rich(t)}</p>`).join('\n')}
 </div>
 <div>
 <img src="${to('/assets/rich-gartenberg-1200.jpg')}" srcset="${[480, 800, 1200].map((w) => `${to(`/assets/rich-gartenberg-${w}.jpg`)} ${w}w`).join(', ')}" sizes="(max-width: 639px) calc(100vw - 80px), (max-width: 979px) 42vw, 524px" width="1200" height="1200" alt="${attr(about.photo.alt)}">
 ${quote(about.quoteUnderPhoto)}
+${about.secondPhoto ? `<figure class="out"><img src="${to(`/assets/${about.secondPhoto.file}-1200.jpg`)}" srcset="${[480, 800, 1200].map((w) => `${to(`/assets/${about.secondPhoto.file}-${w}.jpg`)} ${w}w`).join(', ')}" sizes="(max-width: 639px) calc(100vw - 80px), (max-width: 979px) 42vw, 524px" width="1200" height="960" loading="lazy" alt="${attr(about.secondPhoto.alt)}"><figcaption>${esc(about.secondPhoto.caption)}</figcaption></figure>` : ''}
 </div>
 </section>
 <section class="wrap jobs">

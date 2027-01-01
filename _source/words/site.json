@@ -33,7 +33,7 @@
     "file": "/Rich-Gartenberg-Resume.pdf",
     "alt": "Rich Gartenberg’s one-page resume: program manager, eight years on enterprise programs, with AI work, training rollouts and software programs at Slalom and Avanade"
   },
-  "footerQuestion": "What does your team need?",
+  "footerQuestion": "Tell me what you’re working on.",
   "labels": {
     "roleButtons": "Show me",
     "work": "Work",
@@ -51,7 +51,7 @@
     "next": "Next",
     "skip": "Skip to the page"
   },
-  "description": "Program manager in Seattle with eight years on programs at large companies: AI workflows, training rollouts and a $40M program taken past its goal.",
+  "description": "Program manager in Seattle with eight years on programs at large enterprises: AI workflows, training rollouts and a $40M program taken past its goal.",
   "tabs": {
     "home": "Rich Gartenberg, program manager, AI enablement"
   },

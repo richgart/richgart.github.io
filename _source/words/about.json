@@ -1,16 +1,40 @@
 {
   "headline": "I started in data, and the people side pulled me into running programs.",
   "text": [
-    "My first jobs were analyst jobs. I priced phone service, audited Amazon listings and reviewed deal registrations. I found I was at my best with people and questions, and that’s what moved me into program management.",
-    "I’m usually brought onto programs that are moving fast, where everyone is busy. I work out what matters most, get people working together and build what the team is missing. My longest projects ran 12 to 18 months, so I’ve had to live with what I built.",
-    "Lately that means AI, and I start with the people who will use it. I find out what takes up their day, build a tool to handle it and teach them to run it. They stay in the loop to check the results, and they get more time for solving problems.",
+    "My first jobs were analyst jobs. I priced phone service, audited Amazon listings and reviewed thousands of deals. I found I was at my best with people and questions, and that’s what moved me into program management.",
+    "I’m usually brought onto programs that are moving fast, where everyone is busy. The longest ran 12 to 18 months, so I’ve had to live with what I built.",
+    "Lately I build with AI, and I start with the people who will use it. I find out what takes up their day, build a tool to handle it and teach them to run it. They stay in the loop to check the results, and they get more time for solving problems.",
     "I live in Seattle and work at Slalom."
+  ],
+  "greatHeading": "What I’m great at",
+  "great": [
+    {
+      "name": "Working through complicated situations",
+      "text": "I stay calm and find the first thing to fix. On a <<$1B+>> program with <<hundreds of open defects>>, I got a month of debate [[down to one page]]."
+    },
+    {
+      "name": "Bringing order to chaos",
+      "text": "I untangle the process and the group dynamics. On a bank rollout, I kept <<18 workstreams>> and two vendors [[on their dates]] while the scope was still being settled."
+    },
+    {
+      "name": "Helping a whole team do more, faster",
+      "text": "I look for what slows everyone down and fix it once. [[All ten program managers]] on my current program use an AI workflow I built, and it has saved [[hundreds of hours]]."
+    },
+    {
+      "name": "Reading people and building trust quickly",
+      "text": "I get to know people before I ask them for anything. On one program, I went from the new person to the one the client [[looked to first]] within two months."
+    }
   ],
   "photo": {
     "file": "rich-gartenberg.jpg",
     "alt": "Rich Gartenberg smiling, in a gray suit, blue shirt and Snoopy tie, with white hydrangeas behind him"
   },
   "quoteUnderPhoto": "interest",
+  "secondPhoto": {
+    "file": "great-wall",
+    "alt": "Rich smiling on the Great Wall of China with a hiking backpack, the wall climbing a green ridge behind him",
+    "caption": "On the Great Wall of China"
+  },
   "jobsHeading": "Where I’ve worked",
   "jobs": [
     {
@@ -18,35 +42,35 @@
       "about": null,
       "role": "<<Senior consultant>>",
       "years": "2021–now",
-      "text": "Program and AI work for [[seven large companies]], including eight of the projects on this site."
+      "text": "Ran programs, built AI tools and trained teams at [[seven large enterprises]]. Eight of those projects are on this site."
     },
     {
       "company": "Avanade",
       "about": "Microsoft and Accenture joint venture",
       "role": "<<Consultant>>",
       "years": "2019–2021",
-      "text": "Led the AI ticketing tool. Taught [[100+ procurement staff]] a tool built for 10,000 users. Moved a [[160+ person]] global hack week online, which earned an award given to [[nine of 3,000+ people]] each quarter."
+      "text": "Led a [[22\u2011person team]] that built an AI ticketing tool. Trained [[100+ procurement staff]] on a new tool made for 10,000 users. Moved a [[160+ person]] global hack week online and won the company’s top delivery award, given to [[nine of 3,000+ people]] a quarter."
     },
     {
       "company": "Logic20/20",
       "about": null,
       "role": "<<Analyst>>",
       "years": "2018–2019",
-      "text": "Reviewed every Asia\u2011Pacific deal registration, [[more than 5,000 a year]], in about half the time allowed."
+      "text": "Ran a multinational business desk, reviewing [[5,000+ deals a year]] in about half the time allowed."
     },
     {
       "company": "Gradient",
       "about": "Pioneer Square Labs startup",
       "role": "<<Business analyst>>",
       "years": "2018",
-      "text": "Worked with the <<CEO>> on e\u2011commerce data and built the audit that became [[the product’s dashboard]]."
+      "text": "Worked with the <<CEO>> on e\u2011commerce data and built an audit that became [[the product’s dashboard]]."
     },
     {
       "company": "Audian",
       "about": "VoIP startup",
       "role": "<<Financial analyst>>",
       "years": "2016–2018",
-      "text": "Analyzed [[millions of call records]] and built the [[calculator sales used for quoting]]."
+      "text": "Analyzed [[millions of call records]] and built a pricing calculator that [[the sales team used for quotes]]."
     }
   ],
   "paperHeading": "On paper",
